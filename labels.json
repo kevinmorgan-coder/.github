@@ -1,0 +1,47 @@
+[
+    {
+        "color": "cfd3d7",
+        "description": "Not scheduled yet",
+        "name": "Backlog"
+    },
+    {
+        "color": "d73a4a",
+        "description": "Type: bug",
+        "name": "bug"
+    },
+    {
+        "color": "FBCA04",
+        "description": "MoSCoW: could have",
+        "name": "could"
+    },
+    {
+        "color": "0E8A16",
+        "description": "Type: feature",
+        "name": "feature"
+    },
+    {
+        "color": "B60205",
+        "description": "MoSCoW: must have",
+        "name": "must"
+    },
+    {
+        "color": "0E8A16",
+        "description": "No open questions; ready to build",
+        "name": "Ready"
+    },
+    {
+        "color": "D93F0B",
+        "description": "MoSCoW: should have",
+        "name": "should"
+    },
+    {
+        "color": "1D76DB",
+        "description": "Type: task",
+        "name": "task"
+    },
+    {
+        "color": "C5DEF5",
+        "description": "MoSCoW: won't have this time",
+        "name": "wont"
+    }
+]
