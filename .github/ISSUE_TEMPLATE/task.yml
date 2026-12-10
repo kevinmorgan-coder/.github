@@ -1,0 +1,36 @@
+name: Task
+description: "Work that isn't a feature or a fix: docs, refactoring, setup, chores"
+labels: ["task"]
+body:
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority (MoSCoW)
+      description: Add the matching label too (must, should, could or wont).
+      options:
+        - must
+        - should
+        - could
+        - wont
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Bullets.
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: A checklist. Write anything that can be automated as a test.
+      value: "- [ ] "
+    validations:
+      required: true
